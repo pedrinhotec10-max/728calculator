@@ -1,0 +1,41 @@
+Num = 0
+Sub_var = 0
+Add_var = 0
+Div_var = 0
+Mult_var = 0
+Show = False
+Answer = 0
+
+def sub(Num, Sub_var):
+    global Show, Answer
+    Answer = Num - Sub_var
+    Show = True
+    return Answer
+
+def add(Num, Add_var):
+    global Show, Answer
+    Answer = Num + Add_var
+    Show = True
+    return Answer
+
+def divi(Num, Div_var):
+    global Show, Answer
+    Answer = Num / Div_var
+    Show = True
+    return Answer
+
+def mult(Num, Mult_var):
+    global Show, Answer
+    Answer = Num * Mult_var
+    Show = True
+    return Answer
+
+# teste
+sub(50, 1)
+if Show == True:
+    print(f"o resultado e {Answer}")  # o resultado e 49
+    Show = False  # reseta pra próxima conta
+
+add(10, 5)
+if Show == True:
+    print(f"o resultado e {Answer}")  # o resultado e 15
